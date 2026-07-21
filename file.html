@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLASSIC GRILLS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Ember particle canvas: sits behind hero content, purely atmospheric -->
+<canvas id="ember-canvas"></canvas>
+
+<!-- ============ NAV ============ -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">◐</span>
+      <span class="logo-text">Classic GrillS</span>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <a href="#philosophy">Philosophy</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reserve">Reserve</a>
+      <a href="#contact">Visit</a>
+    </nav>
+    <a href="#reserve" class="btn btn-ghost nav-cta">Reserve a table</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Wood fire &middot; Deep roots &middot; Ibadan, Nigeria</p>
+      <h1 class="hero-title">
+        <span>Cooked over</span>
+        <span class="flame-word">flame.</span>
+        <span>Grown from</span>
+        <span class="root-word">root.</span>
+      </h1>
+      <p class="hero-sub">
+        Classic Grills is a wood-fired kitchen built around West African staples —
+        smoked palm oil, charred plantain, slow embers — reworked for a modern table.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">View the menu</a>
+        <a href="#reserve" class="btn btn-outline">Reserve a table</a>
+      </div>
+    </div>
+    <button class="scroll-cue" id="scroll-cue" aria-label="Scroll to next section">
+      <span>Scroll</span>
+      <i></i>
+    </button>
+  </section>
+
+  <!-- ============ PHILOSOPHY ============ -->
+  <section class="philosophy" id="philosophy">
+    <div class="philosophy-visual" aria-hidden="true">
+      <div class="ember-block"></div>
+      <div class="ember-block ember-block--small"></div>
+      <span class="philosophy-tag">01 — The Fire</span>
+    </div>
+    <div class="philosophy-copy">
+      <p class="section-eyebrow">Our philosophy</p>
+      <h2 class="section-title">We don't hide the fire. <br>We build the menu around it.</h2>
+      <p class="section-text">
+        Every dish that leaves this kitchen has touched an open flame — grilled, smoked,
+        charred, or slow-roasted in embers. It's the oldest way to cook, and still the
+        one that gets the most honest flavor out of a plate of jollof rice, a whole fish,
+        or a pot of stew that's been simmering since sunrise.
+      </p>
+      <p class="section-text">
+        The "root" half is just as deliberate: cassava, yam, egusi, uziza — ingredients
+        with real West African lineage, sourced from growers we know by name, served
+        without apology for being exactly what they are.
+      </p>
+      <div class="philosophy-stats">
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Wood-fired</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">14</span>
+          <span class="stat-label">Local growers</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">6am</span>
+          <span class="stat-label">Embers lit daily</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="menu-section" id="menu">
+    <p class="section-eyebrow center">The table</p>
+    <h2 class="section-title center">Tonight's Menu</h2>
+    <p class="section-text center menu-intro">
+        Great food, nice environment, and fast delivery
+    </p>
+
+    <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Menu categories"></div>
+    <div class="menu-grid" id="menu-grid"></div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery" id="gallery">
+    <p class="section-eyebrow center">From the fire</p>
+    <h2 class="section-title center">A few moments in the kitchen</h2>
+    <div class="gallery-grid" id="gallery-grid"></div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials">
+    <div class="testimonial-track" id="testimonial-track">
+      <blockquote class="testimonial active" data-index="0">
+        <p>&ldquo;The suya-spiced short rib was the best thing I've eaten in Ibadan this year. Full stop.&rdquo;</p>
+        <cite>— Folake A., regular guest</cite>
+      </blockquote>
+      <blockquote class="testimonial" data-index="1">
+        <p>&ldquo;Smoky, unpretentious, and clearly cooked by people who grew up eating this food.&rdquo;</p>
+        <cite>— Tunde O., food writer</cite>
+      </blockquote>
+      <blockquote class="testimonial" data-index="2">
+        <p>&ldquo;Booked for two, ended up staying three hours. The jollof alone is worth the trip.&rdquo;</p>
+        <cite>— Chiamaka N., first-time guest</cite>
+      </blockquote>
+    </div>
+    <div class="testimonial-dots" id="testimonial-dots"></div>
+  </section>
+
+  <!-- ============ RESERVE ============ -->
+  <section class="reserve" id="reserve">
+    <div class="reserve-copy">
+      <p class="section-eyebrow">Book a table</p>
+      <h2 class="section-title">Come sit by the fire</h2>
+      <p class="section-text">
+        Tables are limited — we keep the room small so every dish still gets full
+        attention from the grill. Large parties (8+) should reach out directly by phone.
+      </p>
+      <ul class="reserve-facts">
+        <li><strong>Hours</strong> Mon–Sun, 10:00 – 2:00am</li>
+        <li><strong>Address</strong> Favos Junction, 3b Oluyole way, New Bodija, Ibadan</li>
+        <li><strong>Phone</strong> +234 813 090 4927</li>
+      </ul>
+    </div>
+
+    <form class="reserve-form" id="reserve-form" novalidate>
+      <div class="form-row">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" required placeholder="Your name">
+      </div>
+      <div class="form-row form-row--split">
+        <div>
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div>
+          <label for="time">Time</label>
+          <input type="time" id="time" name="time" required>
+        </div>
+      </div>
+      <div class="form-row form-row--split">
+        <div>
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests" required>
+            <option value="">Select</option>
+            <option>1</option><option>2</option><option>3</option>
+            <option>4</option><option>5</option><option>6</option>
+            <option>7+ (call us)</option>
+          </select>
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" required placeholder="080X XXX XXXX">
+        </div>
+      </div>
+      <div class="form-row">
+        <label for="notes">Notes <span>(optional)</span></label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Allergies, celebrations, seating requests..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Request reservation</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="contact">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark">◐</span>
+      <span class="logo-text">Classic Grills</span>
+      <p>Great food, nice environment, and fast delivery</p>
+    </div>
+    <div class="footer-col">
+      <h4>Visit</h4>
+      <p>Favos Junction, 3b Oluyole way, New Bodija, 200221 <br>Ibadan North, Oyo State</p>
+      <p>+234 813 090 4927</p>
+    </div>
+    <div class="footer-col">
+      <h4>Hours</h4>
+      <p>Mon–Sun · 10:00 – 2:00am</p>
+    </div>
+    <div class="footer-col">
+      <h4>Follow</h4>
+      <div class="footer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Classic Grills All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
